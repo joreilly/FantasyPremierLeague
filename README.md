@@ -1,6 +1,6 @@
 # Fantasy Premier League
 
-![kotlin-version](https://img.shields.io/badge/kotlin-2.4.10-blue?logo=kotlin)
+![kotlin-version](https://img.shields.io/badge/kotlin-2.5.0-blue?logo=kotlin)
 
 **Compose Multiplatform** project running on following
 * Android 
